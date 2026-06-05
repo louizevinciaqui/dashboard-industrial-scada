@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Industrial SCADA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Dashboard Industrial SCADA</h1>
+
+        <div class="login">
+            <input type="text" id="nomeOperador" placeholder="Nome do Operador">
+            <button onclick="validarAcesso()">Entrar</button>
+            <p id="mensagemAcesso"></p>
+        </div>
+
+        <div id="painel" style="display:none;">
+
+            <h2>Máquinas</h2>
+
+            <select id="listaMaquinas" onchange="atualizarStatus()">
+                <option value="">Selecione uma máquina</option>
+            </select>
+
+            <p id="statusMaquina">Status da Máquina</p>
+
+            <h2>Sensor Térmico</h2>
+
+            <div id="temperatura">
+                Temperatura: <span id="valorTemperatura">0°C</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
